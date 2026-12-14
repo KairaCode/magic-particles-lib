@@ -28,6 +28,6 @@ public class MagicParticlesLib {
     }
 
     private static void gatherData(GatherDataEvent.Client event) {
-        event.createProvider(MagicParticlesLibParticleDescriptionProvider::new);
+        event.addProvider(MagicParticlesLibParticleDescriptionProvider::new);
     }
 }
