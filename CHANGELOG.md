@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [release/v26.4-1.11.2] - 2026-12-14
+### :wrench: Chores
+- [`79a86e6`](https://github.com/klikli-dev/magic-particles-lib/commit/79a86e6db03ad8673c3054694fa5886174f8bcf2) - update NeoForge to 26.4.0.32-beta *(commit by [@klikli-dev](https://github.com/klikli-dev))*
+
+
 ## [release/v26.4-1.11.0] - 2026-12-08
 ### :wrench: Chores
 - [`9cd690b`](https://github.com/klikli-dev/magic-particles-lib/commit/9cd690b52825dc3e4fc0b52c2cc1e563baab74a3) - update to Minecraft 26.4 *(PR [#16](https://github.com/klikli-dev/magic-particles-lib/pull/16) by [@klikli-dev](https://github.com/klikli-dev))*
@@ -124,3 +129,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [release/v26.3-1.10.0]: https://github.com/klikli-dev/magic-particles-lib/compare/release/v26.3-1.9.1...release/v26.3-1.10.0
 [release/v26.3-1.11.0]: https://github.com/klikli-dev/magic-particles-lib/compare/release/v26.3-1.10.0...release/v26.3-1.11.0
 [release/v26.4-1.11.0]: https://github.com/klikli-dev/magic-particles-lib/compare/release/v26.4-0.0.0...release/v26.4-1.11.0
+[release/v26.4-1.11.2]: https://github.com/klikli-dev/magic-particles-lib/compare/release/v26.4-1.11.1...release/v26.4-1.11.2
