@@ -123,6 +123,7 @@ jobs:
 
       - name: Publish to CurseForge
         if: ${{ env.CURSEFORGE_MOD_ID != '' && env.CURSEFORGE_TOKEN != '' }}
+        continue-on-error: true
         uses: Kir-Antipov/mc-publish@v3
         with:
           curseforge-id: ${{ env.CURSEFORGE_MOD_ID }}
